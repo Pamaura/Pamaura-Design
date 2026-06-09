@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos - Pamaura, diseñadora gráfica</title>
+    <link rel="stylesheet" href="css/styles2.css">
+</head>
+<body>
+
+    <!-- HEADER  -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Pamaura</div>
+                <!-- Botón hamburguesa (3 líneas) -->
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                    <i class="fas-fa-bars"><img src="images/menu.svg" alt="hamburguesa"></i>
+                </button>
+
+                <!-- Enlaces de navegación -->
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#features">Sobre mí</a></li>
+                    <li><a href="index.html#blog">Especialidades</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="#cta" class="btn-primary">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN DE PROYECTOS -->
+    <section id="clients" class="clients">
+        <div class="container">
+            <h2>Proyectos destacados</h2>
+            <p>Una selección de mis mejores trabajos</p>
+            
+            <!-- Slider 1 -->
+            <h2 class="slider-title">Aequora</h2>
+            <div class="clients-slider">
+                <div class="hero-slider">
+                    <div class="hero-slide active">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Aequora puede parecer una tipografía moderna debido a su modulación y a sus finos y largos remates, pero no lo es.</p>
+                                <p>Sus remates no llegan a ser filiformes, y contiene remates como los de la “E” característicos de las romanas antiguas, por lo que se posiciona en las romanas de transición.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/especimenes.jpg" alt="Proyecto Aequora">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Como resultado, Aequora se caracteriza por ser una tipografía con una imagen muy elegante y estilizada.</p>
+                                <p>Se trata de una tipografía de alta legibilidad ideal para publicaciones formales o para etiquetas de productos como botellas de vino.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/botella.jpg" alt="Proyecto Nakama Ramen">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Aequora cubre principalmente idiomas como el español, francés, portugués, italiano o inglés, aunque su espectro es mucho más amplio.</p>
+                                <p>Incluye 405 glifos, es compatible con un 87% de idiomas y tiene un 87% de diacríticos del Latin Plus incluidos.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/libro.jpg" alt="Proyecto Alicia">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<div class="slider-navigation">
+    <button class="slider-arrow prev" onclick="moveSlide(0, -1)">
+        <i class="fas fa-chevron-left"><img src="images/izquierda.svg" alt="flecha"></i>
+    </button>
+    
+    <div class="hero-dots">
+        <span class="dot active" onclick="changeSlide(0, 0)"></span>
+        <span class="dot" onclick="changeSlide(0, 1)"></span>
+        <span class="dot" onclick="changeSlide(0, 2)"></span>
+    </div>
+    
+    <button class="slider-arrow next" onclick="moveSlide(0, 1)">
+        <i class="fas fa-chevron-right"><img src="images/derecha.svg" alt="flecha"></i>
+    </button>
+</div>
+            </div>
+
+            <!-- Slider 2 -->
+            <h2 class="slider-title">Branding Nakama Ramen</h2>
+            <div class="clients-slider">
+                <div class="hero-slider">
+                    <div class="hero-slide active">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Se diseñó una identidad corporativa ficticia del restaurante Nakama Ramen.</p>
+                                <p>El logotipo fue diseñado para ser versátil, legible y adaptable en diferentes formatos y soportes. Se diseñó una mascota que conecta directamente con el espíritu de Nakama Ramen: Kuma-chan, un osito panda rojo.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/logo.svg" alt="Proyecto Aequora Detalle">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Se incluyó un manual de identidad corporativa y una presentación de la marca, además de los diseños de sus diferentes aplicaciones siguiendo los criterios del manual.</p>
+                                <p>Se diseñó de la carta de los platos y bebidas del restaurante, utilizando el logotipo, los recursos gráficos creados y los colores y tipografías corporativos.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/carta.jpg" alt="Proyecto Nakama Ramen Detalle">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>También se diseñó una serie de carteles con fotografías del restaurante para publicitar el local siguiendo la identidad verbal propuesta.</p>
+                                <p>Otras de las aplicaciones diseñadas fueron la carta de visita, una carpeta de empresa, camisetas de la marca y un dúo de carteles promocionando la comida del restaurante.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/trio.jpg" alt="Proyecto Alicia Detalle">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<div class="slider-navigation">
+    <button class="slider-arrow prev" onclick="moveSlide(1, -1)">
+        <i class="fas fa-chevron-left"><img src="images/izquierda.svg" alt="flecha"></i>
+    </button>
+    
+    <div class="hero-dots">
+        <span class="dot active" onclick="changeSlide(1, 0)"></span>
+        <span class="dot" onclick="changeSlide(1, 1)"></span>
+        <span class="dot" onclick="changeSlide(1, 2)"></span>
+    </div>
+    
+    <button class="slider-arrow next" onclick="moveSlide(1, 1)">
+        <i class="fas fa-chevron-right"><img src="images/derecha.svg" alt="flecha"></i>
+    </button>
+</div>
+            </div>
+
+            <!-- Slider 3 -->
+            <h2 class="slider-title">Libro Alicia en el País de las Maravillas</h2>
+            <div class="clients-slider">
+                <div class="hero-slider">
+                    <div class="hero-slide active">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Diseño, maquetación y encuadernación artesanal del libro Alicia en el País de las Maravillas de Lewis Carrol. Incluye el diseño de la cubierta y sobrecubierta, al igual que la maquetación y el diseño de todo el cuerpo del libro.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/cubierta.jpg" alt="Proyecto Aequora Extra">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Incluye información del autor y del libro en las solapas de la sobrecubierta, todo con gráficos vectoriales y siguiendo la gama cromática, que consta principalmente de un azul verdoso fantasioso acorde al contenido del libro.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/portada.jpg" alt="Proyecto Nakama Ramen Extra">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Se encuadernó artesanalmente utilizando la técnica de cadeneta con hilo encerado, aguja y refuerzo de cola blanca. El hilo utilizado tiene un color beige para destacar su proceso artesanal.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/encuadernacion.jpg" alt="Proyecto Alicia Extra">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<div class="slider-navigation">
+    <button class="slider-arrow prev" onclick="moveSlide(2, -1)">
+        <i class="fas fa-chevron-left"><img src="images/izquierda.svg" alt="flecha"></i>
+    </button>
+    
+    <div class="hero-dots">
+        <span class="dot active" onclick="changeSlide(2, 0)"></span>
+        <span class="dot" onclick="changeSlide(2, 1)"></span>
+        <span class="dot" onclick="changeSlide(2, 2)"></span>
+    </div>
+    
+    <button class="slider-arrow next" onclick="moveSlide(2, 1)">
+        <i class="fas fa-chevron-right"><img src="images/derecha.svg" alt="flecha"></i>
+    </button>
+</div>
+            </div>
+
+            <!-- Slider 4 -->
+            <h2 class="slider-title">Cuaderno caligráfico</h2>
+            <div class="clients-slider">
+                <div class="hero-slider">
+                    <div class="hero-slide active">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Estudio y ejecución de las principales caligrafías de la historia.</p>
+                                <p>Incluye un muestrario con los abecedarios completos de cada caligrafía, contiene el grupo de Antiguas, el grupo de Carolingia y Góticas y el grupo de Humanistas, con un total de 13 abecedarios completos y un párrafo creativo.</p>
+                                <p>Caligrafía Capital Gótica en la imagen.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/capitalgotica.jpg" alt="Proyecto cuaderno 1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Las caligrafías están hechas con una pluma Pilot Parallel Pen de 3,8mm, combinando tintas de diferentes colores para generar degradados.</p>
+                                <p>Cada abecedario está estructurado en una retícula diferente que se adapta al tamaño y forma de cada caligrafía.</p>
+                                <P>Caligrafía Capital Bastarda en la imagen.</P>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/capitalbastarda.jpg" alt="Proyecto cuaderno 2">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Finalmente se encuadernó, dividiendo los grupos por secciones separadas por portadillas donde se explica cada caligrafía, y un papel de cebolla previo a cada abecedario donde se encuentran especificaciones técnicas de cada caligrafía.</p>
+                                <p>Párrafo con la caligrafía Textura Quadrata en la imagen.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/parrafo.jpg" alt="Proyecto cuaderno 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<div class="slider-navigation">
+    <button class="slider-arrow prev" onclick="moveSlide(3, -1)">
+        <i class="fas fa-chevron-left"><img src="images/izquierda.svg" alt="flecha"></i>
+    </button>
+    
+    <div class="hero-dots">
+        <span class="dot active" onclick="changeSlide(3, 0)"></span>
+        <span class="dot" onclick="changeSlide(3, 1)"></span>
+        <span class="dot" onclick="changeSlide(3, 2)"></span>
+    </div>
+    
+    <button class="slider-arrow next" onclick="moveSlide(3, 1)">
+        <i class="fas fa-chevron-right"><img src="images/derecha.svg" alt="flecha"></i>
+    </button>
+</div>
+            </div>
+
+            <!-- Slider 5: Diseño de Packaging (NUEVO) -->
+            <h2 class="slider-title">Dual Track</h2>
+            <div class="clients-slider">
+                <div class="hero-slider">
+                    <div class="hero-slide active">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Dual Track es un proyecto personal de un disco de música creado desde 0 tanto a nivel conceptual como de diseño. Contiene una selección de canciones de mis artistas favoritos divididas por género musical, por un lado el rock español (Cara A) y por otro lado la electrónica (Cara B).</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/portadadisco.jpg" alt="Proyecto Packaging 1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>Se representa gráficamente la unión entre el rock en español y el psytrance, simbolizando que ambos géneros comparten un espíritu de libertad. La estética no solo busca comunicar que la música trasciende barreras a través de los diferentes recursos gráficos creados.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/interiordisco.jpg" alt="Proyecto Packaging 2">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <p>En su interior contiene un libreto de 8 páginas que funciona como una herramienta de descubrimiento. Incluye una breve descripción del propósito del disco, una pequeña bibliografía de cada artista y la recopilación de las diferentes canciones incluídas junto a datos acerca de estas.</p>
+                            </div>
+            <div class="slide-image">
+                                <img src="images/libretodisco.jpg" alt="Proyecto Packaging 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<div class="slider-navigation">
+    <button class="slider-arrow prev" onclick="moveSlide(4, -1)">
+        <i class="fas fa-chevron-left"><img src="images/izquierda.svg" alt="flecha"></i>
+    </button>
+    
+    <div class="hero-dots">
+        <span class="dot active" onclick="changeSlide(4, 0)"></span>
+        <span class="dot" onclick="changeSlide(4, 1)"></span>
+        <span class="dot" onclick="changeSlide(4, 2)"></span>
+    </div>
+    
+    <button class="slider-arrow next" onclick="moveSlide(4, 1)">
+        <i class="fas fa-chevron-right"><img src="images/derecha.svg" alt="flecha"></i>
+    </button>
+</div>
+            </div>
+
+                        <!-- Slider 6: Diseño de Packaging (NUEVO) -->
+            <h2 class="slider-title">Proyectos varios</h2>
+            <div class="clients-slider">
+                <div class="hero-slider">
+                    <div class="hero-slide active">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <h3>Valkiria</h3>
+                                <p>Valkiria es una tipografía decorativa inspirada en las caligrafías góticas.</p>
+                                <p>Todas las letras siguen una retícula en común y está hecha principalmente para idiomas como el inglés.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/valkiria.jpg" alt="Proyecto Packaging 1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <h3>Logotipo Ciudad de Jaén</h3>
+                                <p>Síntesis de la heráldica de la ciudad de Jaén.</p>
+                                <p>Solicitado por el ayuntamiento de Jaén, el logotipo sigue los requisitos dispuestos en el briefing. Se acompañó de una guía de normas gráficas y se incluyeron tres versiones de color.</p>
+                            </div>
+                            <div class="slide-image">
+                                <img src="images/heraldicajaen.jpg" alt="Proyecto Packaging 2">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <h3>Café Costal</h3>
+                                <p>Creación de marca de cafetería ficticia junto a manual de identidad corporativa.</p>
+                                <p>Se llevó a cabo la identidad corporativa completa de la marca, y se diseñaron las diferentes aplicaciones.</p>
+                            </div>
+            <div class="slide-image">
+                                <img src="images/cafecostal.jpg" alt="Proyecto Packaging 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<div class="slider-navigation">
+    <button class="slider-arrow prev" onclick="moveSlide(5, -1)">
+        <i class="fas fa-chevron-left"><img src="images/izquierda.svg" alt="flecha"></i>
+    </button>
+    
+    <div class="hero-dots">
+        <span class="dot active" onclick="changeSlide(5, 0)"></span>
+        <span class="dot" onclick="changeSlide(5, 1)"></span>
+        <span class="dot" onclick="changeSlide(5, 2)"></span>
+    </div>
+    
+    <button class="slider-arrow next" onclick="moveSlide(5, 1)">
+        <i class="fas fa-chevron-right"><img src="images/derecha.svg" alt="flecha"></i>
+    </button>
+</div>
+            </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section id="cta" class="cta">
+                <div class="container">
+                    <h2>Si te gusta mi trabajo no dudes en contactarme.</h2>
+                    <a href="mailto:bobetegris7@gmail.com?subject=Contacto&body=Hola%20Pamaura,%0A%0A" class="btn-primary">Contactar ahora</a>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pamaura</h3>
+                    <p>Estudiante de Enseñanzas Artísticas Superiores de Diseño Gráfico.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/pama_vizion/"><img src="images/Instagram.svg" alt="Instagram"></i></a>
+                        <a href="https://www.behance.net/laurapampum"><img src="images/behance.svg" alt="Behance"></i></a>
+                        <a href="https://www.linkedin.com/in/laura-quesada-carrascosa-982a42413/"><img src="images/linkedin.svg" alt="Linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#features">Sobre mí</a></li>
+                        <li><a href="index.html#blog">Especialidades</a></li>
+                        <li><a href="proyectos.html">Proyectos</a></li>
+                        <li><a href="#cta">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <div class="container">
+                     <a href="mailto:bobetegris7@gmail.com?subject=Contacto&body=Hola%20Pamaura,%0A%0A" class="btn-primary"><h5>Envía un email</h5></a>
+                    </div>                    
+                </div>
+                 <img src="images/pamaura.svg" alt="Blog 3">
+                </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT PARA LOS SLIDERS -->
+    <script>
+        function changeSlide(sliderIndex, slideIndex) {
+            const sliders = document.querySelectorAll('.clients-slider .hero-slider');
+            const targetSlider = sliders[sliderIndex];
+            
+            const slides = targetSlider.querySelectorAll('.hero-slide');
+            const dots = targetSlider.parentElement.querySelectorAll('.dot');
+
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+
+            slides[slideIndex].classList.add('active');
+            dots[slideIndex].classList.add('active');
+        }
+         function moveSlide(sliderIndex, direction) {
+    const sliders = document.querySelectorAll('.clients-slider .hero-slider');
+    const targetSlider = sliders[sliderIndex];
+    const slides = targetSlider.querySelectorAll('.hero-slide');
+    
+    let currentIndex = 0;
+    slides.forEach((slide, index) => {
+        if (slide.classList.contains('active')) {
+            currentIndex = index;
+        }
+    });
+
+    let newIndex = currentIndex + direction;
+    if (newIndex < 0) {
+        newIndex = slides.length - 1;
+    } else if (newIndex >= slides.length) {
+        newIndex = 0;
+    }
+
+    changeSlide(sliderIndex, newIndex);
+}
+
+    <!-- SCRIPT DEL MENÚ HAMBURGUESA -->
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener('click', () => {
+                // Alternar la clase 'active' para mostrar/ocultar
+                navLinks.classList.toggle('active');
+                
+                // Cambiar el icono de hamburguesa a X
+                const icon = menuToggle.querySelector('i');
+                if (navLinks.classList.contains('active')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+
+            // Cerrar el menú al hacer clic en cualquier enlace
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    const icon = menuToggle.querySelector('i');
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                });
+            });
+        }
+    </script>
+
+</body>
+</html>

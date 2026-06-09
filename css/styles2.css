@@ -1,0 +1,466 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #501525;
+    background-color: #fcf9f9;
+}
+
+.container { 
+    max-width: 1400px; 
+    margin: 0 auto; 
+    padding: 0 20px; 
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #501525;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.logo { 
+    display: flex; 
+    align-items: center; 
+    font-size: 24px; 
+    font-weight: 700; 
+    color: #fcf9f9; 
+}
+
+.nav-links { 
+    display: flex; 
+    list-style: none; 
+    gap: 30px; 
+    align-items: center; 
+}
+
+.nav-links a { 
+    text-decoration: none; 
+    color: #fcf9f9; 
+    font-weight: 500; 
+    transition: color 0.3s; 
+}
+
+.nav-links a:hover { 
+    color: #c27d8f; 
+}
+
+.btn-primary {
+    background: #501525; 
+    color: #fcf9f9; 
+    padding: 12px 24px; 
+    border: none; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-weight: 600; 
+    text-decoration: none; 
+    display: inline-block; 
+    transition: all 0.3s;
+}
+
+.btn-primary:hover { 
+    background: #7a203a; 
+    transform: translateY(-2px); 
+}
+
+/* ===== CLIENTS / PROYECTOS ===== */
+.clients { 
+    padding: 80px 0; 
+    text-align: center; 
+}
+
+.clients h2 { 
+    font-size: 32px; 
+    margin-bottom: 10px; 
+    color: #501525; 
+}
+
+.clients p { 
+    color: #5b4349; 
+    margin-bottom: 40px; 
+}
+
+.slider-title {
+    font-size: 24px;
+    color: #501525;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    text-align: left;
+    font-weight: 600;
+    padding: 0 80px;
+
+}
+
+.clients-slider { 
+    margin: 0 0 60px 0; 
+}
+
+.clients-slider .hero-slider {
+    position: relative;
+    min-height: 450px;
+}
+
+.hero-slide { 
+    opacity: 0; 
+    transform: translateX(50px); 
+    transition: opacity 0.8s ease, transform 0.8s ease; 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+}
+
+.hero-slide.active { 
+    opacity: 1; 
+    transform: translateX(0); 
+    position: relative; 
+}
+
+.slide-content {
+    display: flex;
+    align-items: top;
+    justify-content: space-between;
+    gap: 80px;
+    width: 100%;
+    padding: 20px 40px;
+}
+
+.slide-text {
+    flex: 1;
+    text-align: left;
+}
+
+.slide-text h3 {
+    font-size: 28px;
+    color: #501525;
+    margin-bottom: 15px;
+}
+
+.slide-text p {
+    color: #5b4349;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.slide-image {
+    flex: 1;
+    text-align: right;
+}
+
+.slide-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.hero-dots { 
+    text-align: center; 
+    margin-top: 20px; 
+    margin-bottom: 50px;
+}
+
+.dot { 
+    display: inline-block; 
+    width: 10px; 
+    height: 10px; 
+    background: #ccc; 
+    border-radius: 50%; 
+    margin: 0 6px; 
+    cursor: pointer; 
+    transition: background 0.3s ease; 
+}
+
+.dot.active,
+.dot:hover { 
+    background: #501525; 
+}
+
+/* ===== NAVEGACIÓN COMBINADA: FLECHAS + DOTS ===== */
+.slider-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px; /* Espacio entre flechas y dots */
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+/* Las flechas ahora son más pequeñas y sutiles, ya no están sobre el slide */
+.slider-arrow {
+    background: #501525;
+    color: #501525;
+    border: 1px solid rgba(80, 21, 37, 0.3);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.slider-arrow:hover {
+    background: #c27d8f;
+    color: #fcf9f9;
+    border-color: #501525;
+    transform: scale(1.1);
+}
+
+/* Los dots mantienen su estilo pero eliminamos su margen vertical 
+   porque ahora el contenedor padre ya lo controla */
+.slider-navigation .hero-dots {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ===== CTA ===== */
+.cta { 
+    padding: 80px 0; 
+    background: #c27d8f; 
+    text-align: center; 
+}
+
+.cta h2 { 
+    font-size: 40px; 
+    color: #fcf9f9; 
+    margin-bottom: 30px; 
+}
+
+.cta .btn-primary { 
+    background: #fcf9f9; 
+    color: #501525; 
+}
+
+.cta .btn-primary:hover { 
+    background: #501525; 
+    color: #fcf9f9; 
+}
+
+/* ===== FOOTER ===== */
+footer { 
+    background: #501525; 
+    color: #fcf9f9; 
+    padding: 60px 0 30px; 
+}
+
+.footer-content { 
+    display: grid; 
+    grid-template-columns: 2fr 1fr 1fr 2fr; 
+    gap: 60px; 
+    margin-bottom: 40px; 
+}
+
+.footer-section h3 { 
+    font-size: 24px; 
+    margin-bottom: 20px; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+}
+
+.footer-section p { 
+    color: #c27d8f; 
+    font-size: 14px; 
+    line-height: 1.8; 
+}
+
+.footer-section h4 { 
+    font-size: 16px; 
+    margin-bottom: 20px; 
+    color: #fcf9f9; 
+}
+
+.footer-section ul { 
+    list-style: none; 
+}
+
+.footer-section ul li { 
+    margin-bottom: 10px; 
+}
+
+.footer-section ul li a { 
+    color: #c27d8f; 
+    text-decoration: none; 
+    font-size: 14px; 
+    transition: color 0.3s; 
+}
+
+.footer-section ul li a:hover { 
+    color: #fcf9f9; 
+}
+
+.footer-section .btn-primary { 
+    background: #c27d8f; 
+    color: #501525; 
+}
+
+.footer-section .btn-primary:hover { 
+    background: #fcf9f9; 
+    color: #501525; 
+}
+
+
+.social-links { 
+    display: flex; 
+    gap: 15px; 
+    margin-top: 20px; 
+}
+
+.social-links a { 
+    width: 36px; 
+    height: 36px; 
+    background: #c27d8f; 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: #fcf9f9; 
+    transition: all 0.3s; 
+    text-decoration: none; 
+}
+
+.social-links a:hover { 
+    background: #fcf9f9; 
+    color: #501525; 
+}
+
+.footer-bottom { 
+    border-top: 1px solid rgba(255,255,255,0.1); 
+    padding-top: 30px; 
+    text-align: center; 
+    color: #c27d8f; 
+    font-size: 14px; 
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .nav-links { 
+        display: none; 
+    }
+    
+    .slide-content { 
+        flex-direction: column; 
+        text-align: center; 
+    }
+    
+    .slide-image { 
+        text-align: center; 
+        margin-top: 20px; 
+    }
+    
+    .footer-content { 
+        grid-template-columns: 1fr; 
+        gap: 40px; 
+    }
+    
+    .cta h2 { 
+        font-size: 28px; 
+    }
+    
+    .clients-slider .hero-slider {
+        min-height: auto;
+    }
+}
+
+/* =========================================
+   MENÚ HAMBURGUESA RESPONSIVE (FORZADO)
+   ========================================= */
+
+/* 1. Botón hamburguesa: Forzamos que sea visible */
+.menu-toggle {
+    display: none; /* Oculto en escritorio */
+    background: transparent;
+    border: 1px solid #ffffff; /* Borde blanco para que se vea siempre */
+    color: #ffffff !important; /* Icono blanco puro */
+    font-size: 22px;
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.menu-toggle:hover {
+    background: #c27d8f;
+}
+
+/* 2. En móvil (pantallas menores a 768px) */
+@media (max-width: 768px) {
+    /* Mostrar el botón hamburguesa */
+    .menu-toggle {
+        display: block !important;
+    }
+
+
+
+    /* El menú desplegable: oculto por defecto */
+    .nav-links {
+        display: none !important; 
+        position: absolute;
+        top: 100%; /* Justo debajo del header */
+        left: 0;
+        width: 100%;
+        background-color: #501525 !important; /* Fondo oscuro forzado */
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        z-index: 999;
+    }
+
+    /* Cuando JavaScript añade 'active', se muestra */
+    .nav-links.active {
+        display: flex !important;
+    }
+
+    /* Forzar el color de los enlaces a blanco para que se vean */
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px 0;
+        font-size: 18px;
+        color: #ffffff !important; /* Blanco puro forzado */
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .nav-links a:hover {
+        color: #c27d8f !important; /* Color rosado al pasar el ratón */
+    }
+
+    /* Ajuste para el botón de contacto dentro del menú móvil */
+    .nav-links .btn-primary {
+        background-color: #2b0a12 !important;
+        color: #ffffff !important;
+        margin: 10px auto;
+        width: 80%;
+        text-align: center;
+        border-radius: 6px;
+    }
+}
